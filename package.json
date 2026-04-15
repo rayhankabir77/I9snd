@@ -1,0 +1,7 @@
+{
+  "name": "raybil-bot",
+  "version": "1.0.0",
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}
